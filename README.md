@@ -1,0 +1,1 @@
+# add-strut-issue
